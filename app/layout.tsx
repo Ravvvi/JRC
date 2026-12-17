@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Ubuntu, Ubuntu_Mono } from "next/font/google";
+import FloatingWhatsAppButton from "@/components/FloatingWhatsAppButton";
 import "./globals.css";
 
 const ubuntu = Ubuntu({
@@ -30,6 +31,7 @@ export default function RootLayout({
     <html lang="id" className={`${ubuntu.variable} ${ubuntuMono.variable}`}>
       <body className="font-sans antialiased bg-slate-50 text-slate-900">
         {children}
+        <FloatingWhatsAppButton />
       </body>
     </html>
   );

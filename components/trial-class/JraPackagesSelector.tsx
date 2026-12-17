@@ -107,7 +107,7 @@ export default function JraPackageSelector({
                   : "text-slate-600 hover:text-slate-900"
               }`}
             >
-              Premium — Rp 500.000 / pertemuan
+              Premium — Rp 500.000 
             </button>
           </div>
         </div>
